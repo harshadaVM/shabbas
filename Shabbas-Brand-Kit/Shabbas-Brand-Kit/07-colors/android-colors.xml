@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shabbas_navy">#293557</color>
+    <color name="shabbas_amber">#DBA323</color>
+    <color name="shabbas_orange">#D68034</color>
+    <color name="shabbas_teal">#36545A</color>
+    <color name="shabbas_butter">#F9E4AD</color>
+    <color name="shabbas_cream">#F8F1DE</color>
+    <color name="shabbas_amber_light">#F5C04A</color>
+    <color name="shabbas_white">#FFFFFF</color>
+</resources>

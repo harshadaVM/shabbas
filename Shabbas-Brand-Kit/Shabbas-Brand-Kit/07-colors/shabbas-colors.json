@@ -1,0 +1,165 @@
+{
+  "brand": "Shabbas",
+  "colors": {
+    "navy": {
+      "name": "Navy ink",
+      "hex": "#293557",
+      "rgb": [
+        41,
+        53,
+        87
+      ],
+      "role": "primary",
+      "use": "Wordmark, text, outlines, primary buttons, app bar (dark)"
+    },
+    "amber": {
+      "name": "Amber gold",
+      "hex": "#DBA323",
+      "rgb": [
+        219,
+        163,
+        35
+      ],
+      "role": "accent / success",
+      "use": "Checkmarks, wins, streaks, progress fills"
+    },
+    "orange": {
+      "name": "Burnt orange",
+      "hex": "#D68034",
+      "rgb": [
+        214,
+        128,
+        52
+      ],
+      "role": "secondary",
+      "use": "Sparkles, highlights, secondary accents, badges"
+    },
+    "teal": {
+      "name": "Teal slate",
+      "hex": "#36545A",
+      "rgb": [
+        54,
+        84,
+        90
+      ],
+      "role": "tertiary",
+      "use": "Inner ring, chips, calm secondary info"
+    },
+    "butter": {
+      "name": "Butter",
+      "hex": "#F9E4AD",
+      "rgb": [
+        249,
+        228,
+        173
+      ],
+      "role": "surface variant",
+      "use": "Badge fills, cards, selected states"
+    },
+    "cream": {
+      "name": "Cream",
+      "hex": "#F8F1DE",
+      "rgb": [
+        248,
+        241,
+        222
+      ],
+      "role": "background",
+      "use": "App background, splash and launch background"
+    },
+    "amberLight": {
+      "name": "Amber light",
+      "hex": "#F5C04A",
+      "rgb": [
+        245,
+        192,
+        74
+      ],
+      "role": "on-primary accent",
+      "use": "Text on navy (tagline pill)"
+    },
+    "white": {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "role": "surface",
+      "use": "Cards on cream, text on orange/teal"
+    }
+  },
+  "contrast": [
+    {
+      "text": "navy",
+      "background": "cream",
+      "ratio": 10.7,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "navy",
+      "background": "butter",
+      "ratio": 9.61,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "navy",
+      "background": "white",
+      "ratio": 12.06,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "amberLight",
+      "background": "navy",
+      "ratio": 7.19,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "cream",
+      "background": "navy",
+      "ratio": 10.7,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "white",
+      "background": "teal",
+      "ratio": 8.16,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "navy",
+      "background": "amber",
+      "ratio": 5.33,
+      "AA_normal": true,
+      "AA_large": true
+    },
+    {
+      "text": "white",
+      "background": "orange",
+      "ratio": 3.0,
+      "AA_normal": false,
+      "AA_large": true
+    },
+    {
+      "text": "navy",
+      "background": "orange",
+      "ratio": 4.02,
+      "AA_normal": false,
+      "AA_large": true
+    },
+    {
+      "text": "teal",
+      "background": "cream",
+      "ratio": 7.24,
+      "AA_normal": true,
+      "AA_large": true
+    }
+  ]
+}
